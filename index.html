@@ -1,7 +1,79 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>蚂蚁 · 数字资产</title>
-<style>html{background:#101317;color:#e6edee;font:16px system-ui}body{max-width:1240px;margin:4vw auto;padding:0 4vw}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:22px}img{display:block;width:100%;height:auto;border-radius:5px;margin-bottom:10px}a{color:#ecf4f3;text-decoration:none}a:hover{color:#91e3d0}p{color:#98caba;margin-bottom:32px}</style></head><body>
-<h1>蚂蚁 · 三维数字资产</h1><p>Mirato &amp; Astra6.3　/　选择模型即可旋转，查看白模与线框。</p><main></main>
-<script src="viewer/catalog.js"></script>
-<script>for(const m of window.ANT_MODELS){const a=document.createElement("a"),i=document.createElement("img");i.src=m.thumbnail;i.alt="";a.href=m.viewer;a.append(i,m.name);document.querySelector("main").append(a)}</script>
-</body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1115">
+  <meta name="description" content="《流浪地球3》预告片《蚂蚁》的非官方三维复刻研究。旋转查看 24 个模型，下载 40 份 Blender 工程。">
+  <meta property="og:title" content="蚂蚁 · 三维资产库 — Mirato &amp; Astra6.3">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="《流浪地球3》预告片非官方三维重建。拆看 24 个模型，下载 40 份可编辑的 Blender 工程。">
+  <meta property="og:image" content="https://miratoo.github.io/wandering-earth-3-blender-assets/previews/P25b.jpg">
+  <meta property="og:image:alt" content="03 号雪站与输送廊的 Blender 实渲图">
+  <meta property="og:url" content="https://miratoo.github.io/wandering-earth-3-blender-assets/">
+  <title>蚂蚁 · 三维资产库 — Mirato &amp; Astra6.3</title>
+  <link rel="stylesheet" href="catalog.css">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" as="image" href="previews/P25b.jpg">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="m5 19 14-14M6 5h13v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2.3c-1.6 1.3-2 1.3-2 2.7m0 3v-.15"/></symbol>
+    <symbol id="github" viewBox="0 0 16 16"><path stroke="none" fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.08.55-.17.55-.38l-.01-1.49c-2.23.49-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.22.83 1.22.83.71 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.88.31-1.6.82-2.16-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.84c.68 0 1.36.09 2 .27 1.53-1.03 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.08-1.87 3.76-3.65 3.96.29.25.54.73.54 1.48l-.01 2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></symbol>
+  </svg>
+  <header><nav class="wrap" aria-label="主导航">
+    <a href="./index.html" class="brand"><img width="33" height="33" src="mark.svg" alt=""><strong>蚂蚁</strong><i></i>三维资产库</a>
+    <div class="links">
+      <button id="how" aria-label="使用说明"><svg><use href="#help"/></svg><span>使用说明</span></button>
+      <a class="repo" href="https://github.com/MiRaToo/wandering-earth-3-blender-assets" aria-label="前往 GitHub 仓库" target="_blank" rel="noreferrer"><svg><use href="#github"/></svg><span>GitHub</span></a>
+      <button class="primary" id="get"><svg><use href="#down"/></svg>下载<span class="wide">资源</span></button>
+    </div>
+  </nav></header>
+  <main class="wrap">
+    <section id="spot" aria-label="精选场景">
+      <img id="hero" src="previews/P25b.jpg" alt="" fetchpriority="high">
+      <div class="veil"></div>
+      <div class="intro">
+        <div class="overline"><i></i>精选场景<span> / </span><b id="code">P25b</b></div>
+        <h1 id="title" aria-live="polite">03 号雪站</h1>
+        <p id="pitch"></p>
+        <div class="actions">
+          <a class="primary" id="rotate"><svg><use href="#cube"/></svg>查看模型</a>
+          <a class="secondary" id="scene"><svg><use href="#down"/></svg>Blender 工程</a>
+        </div>
+      </div>
+      <div class="step"><span id="slideCount"></span><button aria-label="上一个场景" id="prevShot"><svg><use href="#prev"/></svg></button><button aria-label="下一个场景" id="nextShot"><svg><use href="#next"/></svg></button></div>
+    </section>
+    <section class="library" aria-label="项目目录">
+      <div class="topline">
+        <div class="tabs" role="group" aria-label="目录类型">
+          <button aria-pressed="true" id="models">三维模型<small>24</small></button>
+          <button aria-pressed="false" id="projects">Blender 工程<small>40</small></button>
+        </div>
+        <label class="find"><svg><use href="#search"/></svg><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="搜索名称或工程编号" aria-label="搜索名称或工程编号"><kbd>/</kbd></label>
+      </div>
+      <div id="lenses"><div id="filters" role="group" aria-label="分类筛选"></div><span id="hits" role="status"></span></div>
+      <div id="grid"></div>
+      <div class="empty" hidden><p>没有找到匹配的资产</p><button id="clear" class="secondary">清除筛选</button></div>
+      <noscript>请在浏览器中启用 JavaScript，或打开 <a href="https://github.com/MiRaToo/wandering-earth-3-blender-assets/blob/main/ASSETS.md">图文目录</a>。</noscript>
+    </section>
+  </main>
+  <footer class="wrap"><span>Mirato &amp; Astra6.3</span><span>《流浪地球3》预告片《蚂蚁》非官方三维复刻</span><a href="https://github.com/MiRaToo/wandering-earth-3-blender-assets/blob/main/NOTICE.md" target="_blank" rel="noreferrer">来源与使用说明<svg><use href="#out"/></svg></a></footer>
+  <dialog aria-labelledby="dialogTitle" id="panel">
+    <form method="dialog"><button aria-label="关闭"><svg><use href="#close"/></svg></button></form>
+    <section id="details"></section>
+  </dialog>
+  <script src="viewer/catalog.js"></script>
+  <script src="releases.js?v=1.0.0"></script>
+  <script src="projects.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
