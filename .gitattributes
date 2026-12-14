@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+viewer/models/*.js -diff -text linguist-generated=true
+viewer/viewer.js -diff -text linguist-generated=true
+viewer/package-lock.json linguist-generated=true

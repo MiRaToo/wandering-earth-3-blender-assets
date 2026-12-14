@@ -1,0 +1,13 @@
+{
+  "name": "ants-viewer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/viewer.mjs --bundle --minify --legal-comments=inline --format=iife --target=es2022 --outfile=viewer.js",
+    "test": "node src/verify.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.25.10",
+    "three": "0.180.0"
+  }
+}
